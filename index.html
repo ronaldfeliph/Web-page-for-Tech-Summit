@@ -4,21 +4,134 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tech Summit</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 </head>
-<body>
-    <nav class="navbar navbar-expand-lg navbar-dark navbar-primary bg-primary py-1 fixed-top">
-        <div class="container text-white">
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
             <a class="navbar-brand fw-bold" href="#">TechSummit 2025</a>
-            <div class="collapse navbar-collapse">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link">Home</a></li>
-                    <li class="nav-item"><a class="nav-link">Speakers</a></li>
-                    <li class="nav-item"><a class="nav-link">Schedule</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Speakers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Schedule</a></li>                
                 </ul>
             </div>
         </div>
     </nav>
+
+    <main class="container hero-section">
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="card shadow-sm text-center border-0">
+                    <div class="card-body py-5">
+                        <h1 class="display-5 mb-2 fw-bold">Join the Revolution</h1>
+                        <p class="lead text-secondary mb-4">The biggest CSS & HTML conference of the year.</p>
+                        <button class="btn btn-primary btn-lg px-5">Reserve your Seat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-8">
+                <h4 class="mb-3">Billing Address</h4>
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <form class="row g-3">
+                            <div class="col-md-6">
+                                <label for="firstName" class="form-label">First Name</label>
+                                <input type="text" class="form-control" id="firstName" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="lastName" class="form-label">Last Name</label>
+                                <input type="text" class="form-control" id="lastName" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="you@example.com">
+                            </div>
+                            <div class="col-md-5">
+                                <label for="country" class="form-label">Country</label>
+                                <select class="form-select" id="country">
+                                    <option value="">Choose...</option>
+                                    <option>Philippines</option>
+                                    <option>USA</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="zip" class="form-label">Zip</label>
+                                <input type="text" class="form-control" id="zip">
+                            </div>
+
+                            <div class="col-12">
+                                <hr class="my-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="same-address">
+                                    <label class="form-check-label" for="same-address">Shipping address is the same as my billing address</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="save-info">
+                                    <label class="form-check-label" for="save-info">Save this information for next time</label>
+                                </div>
+                                <hr class="my-4">
+                                <button class="btn btn-primary btn-lg w-100" type="submit">Continue to checkout</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h4 class="text-primary m-0">Event Perks</h4>
+                    <span class="badge bg-primary rounded-pill fs-6">3</span>
+                </div>
+
+                <ul class="list-group shadow-sm">
+                    <li class="list-group-item d-flex justify-content-between lh-sm">
+                        <div>
+                            <h6 class="my-0">Workshops</h6>
+                            <small class="text-muted">Hands-on Bootstrap training</small>
+                        </div>
+                        <span class="text-muted">$0</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between lh-sm">
+                        <div>
+                            <h6 class="my-0">Free Lunch</h6>
+                            <small class="text-muted">Gourmet catering</small>
+                        </div>
+                        <span class="text-muted">$0</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between bg-light text-success">
+                        <div>
+                            <h6 class="my-0">Early Bird Promo</h6>
+                            <small>CODE: HTML5</small>
+                        </div>
+                        <span>-$20</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Total (USD)</span>
+                        <strong>$130</strong>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container text-center my-5 py-4">
+        <p class="text-secondary mb-1">© 2025 TechSummit</p>
+        <ul class="list-inline">
+            <li class="list-inline-item"><a href="#">Privacy</a></li>
+            <li class="list-inline-item"><a href="#">Terms</a></li>
+            <li class="list-inline-item"><a href="#">Support</a></li>
+        </ul>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

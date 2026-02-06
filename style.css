@@ -1,0 +1,10 @@
+body {
+    padding-top: 70px;
+    background-color: light;
+}
+.hero-section {
+    margin-top: 3rem;
+}
+.card {
+    border-radius: 12px;
+}
